@@ -1,6 +1,6 @@
 cask "uvim" do
-  version "1.1.2"
-  sha256 "b8184ac0becf9069b3743c195d51a5f0919c928f6b7e31fd9cab063df5840eb1"
+  version "1.1.3"
+  sha256 "13bce1eebcfe41996554f80700202756d5ad1d1bb65b1c608162c4eb37647f11"
 
   url "https://github.com/celve/uvim/releases/download/v#{version}/uvim-#{version}.zip"
   name "uvim"
